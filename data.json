@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-30T10:34:05.943Z",
+ "generatedAt": "2026-12-30T17:57:23.267Z",
  "station": "VIDP",
- "metar": "METAR VIDP 301000Z 28012KT 2100 HZ SCT100 16/06 Q1020 NOSIG",
+ "metar": "METAR VIDP 301730Z 27006KT 2500 BR SCT035 BKN100 10/06 Q1021 NOSIG",
  "notams": [],
  "notamError": "Error: NOTAM HTTP 403"
 }
